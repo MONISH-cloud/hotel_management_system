@@ -14,6 +14,7 @@
     "db:restore": "node scripts/db-restore.mjs",
     "typecheck": "tsc --noEmit",
     "test": "node scripts/run-tests.mjs",
+    "test:api": "node scripts/run-api-tests.mjs",
     "lint": "eslint .",
     "docs:dictionary": "node scripts/gen-data-dictionary.mjs",
     "docs:screenshots": "node scripts/take-screenshots.mjs",
